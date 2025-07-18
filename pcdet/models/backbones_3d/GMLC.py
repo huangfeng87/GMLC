@@ -668,10 +668,7 @@ class GMLC(nn.Module):
         self.linear_out = LIONLayer(self.layer_dim[3]*2, 1, [13, 13, 2], 256, direction=['x', 'y'], shift=shift,
                                       operator=self.linear_operator, layer_id=32, n_layer=self.n_layer)
         self.conv_out = spconv.SparseSequential(
-            spconv.SparseConv3d(self.layer_dim[3]*2, self.layer_dim[3]*2, (2,3,3), stride=1, padding=(0,1,1),
-                                bias=False, indice_key='spconv_down2'),
-            norm_fn(self.layer_dim[3]*2),
-            nn.ReLU(),
+            post_act_block(self.layer_dim[3]*2, self.layer_dim[3]*2, 3, norm_fn=norm_fn, stride=1, padding=1, indice_key='spconv_down2', conv_type='subm')
         )
 
         self.num_point_features = dim
