@@ -92,7 +92,7 @@ MODEL:
 
 
     MAP_TO_BEV:
-        NAME: HeightCompression
+        NAME: DenseFusion
         NUM_BEV_FEATURES: 256
 
     BACKBONE_2D:
