@@ -7,4 +7,4 @@ Please follow the instructions from OpenPCDet. We adopt the same data generation
 
 # Training
 #multi-gpu training
-bash scripts/dist_train.sh 8 --cfg_file cfgs/waymo_momdels/
+bash scripts/dist_train.sh 8 --cfg_file cfgs/waymo_momdels/GMLC_waymo.yaml #waymo models
