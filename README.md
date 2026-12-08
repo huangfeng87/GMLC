@@ -1,6 +1,6 @@
 # GMLC
 Synergizing Global Mamba and Local Convolution for Point Cloud Detection
-<img src="backbone.png" width="80%">
+<img src="backbone.png">
 # Installation
 Please refer to LION for installation.
 # Dataset Preparation
